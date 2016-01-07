@@ -10,3 +10,5 @@ Errors could be resolved by setting up this info on server as soon as registered
 
 Fixed error with regUsersShown, if no registered users had been shown to the user, null error - Rewrote this part with proper Firebase API use instead of converting everything to JSON objects - Check for empty (use numChildren()'s null return instead of manually checking?) - Fixed
 
+Pictures not showing up for registered users- Fixed by fetching image url
+
